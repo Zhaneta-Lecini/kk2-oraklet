@@ -46,8 +46,7 @@ Detta projekt är Kunskapskontroll 2 (KK2) i utbildningen Mjukvaru- och AI-utvec
    Gå till `http://127.0.0.1:8000/docs` i din webbläsare för att använda gränssnittet.
 
 ## 🚦 Testerna
-Projektet har 100% godkända tester (6/6). För att köra testerna i terminalen:
+Projektet har 100% godkända tester (6/6). För att köra tessterna i terminalen:
    ```bash
-   pytest app/tests/ -v
+   pytest app/tests/ -v 
    ```
-   
